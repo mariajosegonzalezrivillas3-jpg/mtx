@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv=" "X-UA-Compatible" content=""IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <import tkinter as tk></import>
+
+    <title>FORM1</title>
+    <!-- FONT AWESOME -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" >
+    <!-- FONT MONTSERRAT -->
+     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">   
+     <!-- CUSTOM CSS -->
+     <link rel="stylesheet" href="styles_1.css">
+</head>
+<body>
+    <form action="/procesar-formulario" method="POST">
+
+  <!-- Campo de texto para nombre -->
+  <label for="nombres">Nombre:</label><br>
+  <input type="text" id="nombres" name="nombres" required><br><br>
+
+  <label for="apellidos">Apellidos:</label><br>
+  <input type="text" id="apellidos" name="apellidos" required><br><br>
+
+  <!-- Campo para correo electrónico -->
+  <label for="email">Correo electrónico:</label><br>
+  <input type="email" id="email" name="email" required><br><br>
+
+    <!-- Campo de texto largo (mensaje) -->
+  <label for="contraseña">Contraseña:</label><br>
+  <input type="password" id="contraseña" name="contraseña" required><br><br>
+
+
+  <!-- Botón de envío -->
+  <button type="submit">Enviar</button>
+</form>
+</body>
